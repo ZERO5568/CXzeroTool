@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         ZERO题库 · 批量答题助手
+// @name         ZERO题库 · 批量答题助手（油猴版本）
 // @namespace    https://zeroanswer.local
 // @version      1.9.32
 // @author       ZeroAnswer
