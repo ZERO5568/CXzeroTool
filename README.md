@@ -1,5 +1,5 @@
 # 免费ZERO题库 · 免费学习通/超星-智慧树/知到批量答题助手
-
+| XXT脚本地址 | [https://greasyfork.org/zh-CN/scripts/465098](https://greasyfork.org/zh-CN/scripts/465098)|
 > 面向超星学习通 / 智慧树（知到）课程任务点的题目批量提取与自动作答辅助工具。
 > 当前版本：**v1.9.32** · 许可证：MIT · 作者：ZeroAnswer
 
